@@ -1,0 +1,124 @@
+[
+  {
+    "file": "code/allocator.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-std=c99",
+      "-pedantic-errors",
+      "-Wall",
+      "-Wextra",
+      "-I",
+      "code",
+      "-DNDEBUG",
+      "-O3",
+      "-c",
+      "-o",
+      "out/allocator_c.o",
+      "code/allocator.c"
+    ],
+    "directory": "/run/media/dimanari/HDD/Coding/Educational/debug_malloc",
+    "output": "out/allocator_c.o"
+  },
+  {
+    "file": "code/test_memory.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-std=c99",
+      "-pedantic-errors",
+      "-Wall",
+      "-Wextra",
+      "-I",
+      "code",
+      "-DNDEBUG",
+      "-O3",
+      "-c",
+      "-o",
+      "out/test_memory_c.o",
+      "code/test_memory.c"
+    ],
+    "directory": "/run/media/dimanari/HDD/Coding/Educational/debug_malloc",
+    "output": "out/test_memory_c.o"
+  },
+  {
+    "file": "code/allocator.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-std=c99",
+      "-pedantic-errors",
+      "-Wall",
+      "-Wextra",
+      "-I",
+      "code",
+      "-D_DEBUG",
+      "-g",
+      "-c",
+      "-o",
+      "out/allocator_c_d.o",
+      "code/allocator.c"
+    ],
+    "directory": "/run/media/dimanari/HDD/Coding/Educational/debug_malloc",
+    "output": "out/allocator_c_d.o"
+  },
+  {
+    "file": "code/test_memory.c",
+    "arguments": [
+      "/usr/bin/gcc",
+      "-std=c99",
+      "-pedantic-errors",
+      "-Wall",
+      "-Wextra",
+      "-I",
+      "code",
+      "-D_DEBUG",
+      "-g",
+      "-c",
+      "-o",
+      "out/test_memory_c_d.o",
+      "code/test_memory.c"
+    ],
+    "directory": "/run/media/dimanari/HDD/Coding/Educational/debug_malloc",
+    "output": "out/test_memory_c_d.o"
+  },
+  {
+    "file": "code/allocator.c",
+    "arguments": [
+      "/usr/bin/x86_64-w64-mingw32-gcc",
+      "--static",
+      "-std=c99",
+      "-pedantic-errors",
+      "-Wall",
+      "-Wextra",
+      "-I",
+      "code",
+      "-DNDEBUG",
+      "-O3",
+      "-c",
+      "-o",
+      "out/allocator_c_win.o",
+      "code/allocator.c"
+    ],
+    "directory": "/run/media/dimanari/HDD/Coding/Educational/debug_malloc",
+    "output": "out/allocator_c_win.o"
+  },
+  {
+    "file": "code/test_memory.c",
+    "arguments": [
+      "/usr/bin/x86_64-w64-mingw32-gcc",
+      "--static",
+      "-std=c99",
+      "-pedantic-errors",
+      "-Wall",
+      "-Wextra",
+      "-I",
+      "code",
+      "-DNDEBUG",
+      "-O3",
+      "-c",
+      "-o",
+      "out/test_memory_c_win.o",
+      "code/test_memory.c"
+    ],
+    "directory": "/run/media/dimanari/HDD/Coding/Educational/debug_malloc",
+    "output": "out/test_memory_c_win.o"
+  }
+]
